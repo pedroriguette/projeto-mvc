@@ -1,3 +1,5 @@
+const postModel = require('../models/postModel')
+
 const postController = {
     // GET
     index: (req, res) => {
@@ -6,4 +8,4 @@ const postController = {
     }
 }
 
-module.export = postController 
+module.exports = postController 
