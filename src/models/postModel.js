@@ -36,4 +36,4 @@ const postModel = {
     }
 }
 
-module.export = postModel
+module.exports = postModel
