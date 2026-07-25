@@ -17,7 +17,7 @@ const postModel = {
             title: title,
             content: content,
             createdAt: new Date(),
-            updateAt: new Date()
+            updatedAt: new Date()
         }
         return post
     },
